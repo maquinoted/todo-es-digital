@@ -45,7 +45,7 @@ import ContactForm from '../components/ContactForm.astro';
       "@type": "City",
       "name": "Guatemala"
     },
-    "description": "Servicio de oficina virtual líder en Guatemala con dirección fiscal y comercial en Zona Pradera."
+    "description": "Servicio de oficina virtual en Guatemala con dirección fiscal y comercial en Zona Pradera."
   },
   {
     "@context": "https://schema.org",
@@ -86,51 +86,35 @@ import ContactForm from '../components/ContactForm.astro';
         }
       },
       "datePublished": "2024-01-01T08:00:00-06:00",
-      "dateModified": "2026-11-22T00:00:00-06:00"
+      "dateModified": "2026-12-01T00:00:00-06:00"
     }
   ]
 }
 </script>
 
 <script type="application/ld+json" is:inline>
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "¿Qué requisitos necesito para contratar una oficina virtual en Guatemala?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Para empresas nuevas, requerimos el DPI del representante legal y el nombre comercial. Para empresas existentes, copia de la patente de comercio y DPI. El proceso de activación en Zona Pradera es inmediato tras la firma del contrato."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿El domicilio fiscal en Zona Pradera es aceptado por la SAT?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí, nuestras oficinas virtuales proporcionan una dirección física real en Torre 2 de Zona Pradera, la cual cumple con todos los requisitos de la SAT y el Registro Mercantil para la inscripción de sociedades y empresas individuales."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Cómo funciona el sistema de PBX Cloud incluido?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Se le asigna un número fijo de Guatemala. Una recepcionista profesional atiende sus llamadas con el nombre de su empresa y las transfiere a su móvil o correo mediante tecnología VoIP de última generación."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Puedo usar las salas de reuniones en Zona 10 con mi plan?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí, dependiendo del plan elegido (Básico, EOffice o Premium), usted cuenta con una bolsa de horas mensuales para utilizar nuestras salas de juntas climatizadas con internet de alta velocidad en Zona Pradera."
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué planes incluyen PBX Cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los planes Básico, EOffice y Premium incluyen PBX Cloud. También puede contratarlo por separado. El plan Dirección Fiscal incluye dirección y correspondencia."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuántas horas de sala incluye cada plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El plan Básico incluye 8 horas al mes, EOffice incluye 25 y Premium incluye 40."
+      }
+    }
+  ]
+}
 </script>
 
   <section class="hero-clean">
@@ -146,7 +130,7 @@ import ContactForm from '../components/ContactForm.astro';
       <div class="hero-grid-split">
         <div class="text-block">
           <p class="lead">
-            Potencie su negocio con nuestro servicio de <strong>oficina virtual</strong> y proyecte la imagen profesional que sus clientes exigen mientras trabaja desde la comodidad de su hogar, con todos los servicios de una oficina tradicional, reduciendo costos administrativos.
+            Atendemos en Zona Pradera, Torre II, oficina 1108. Puede contratar una dirección fiscal y comercial con recepción de correspondencia o elegir un plan con sala de reuniones y telefonía empresarial.
           </p>
         </div>
         <div class="image-block">
@@ -158,7 +142,21 @@ import ContactForm from '../components/ContactForm.astro';
 
   <section id="planes" class="pricing-expert">
     <div class="container">
-      <h2 class="text-center">Planes de oficina virtual diseñados para su éxito empresarial</h2>
+      <h2 class="text-center">Planes y precios de oficina virtual en Zona 10</h2>
+      <p>El plan Dirección Fiscal se paga por adelantado. Antes de contratar, confirme en su cotización el total a pagar y si corresponde el cargo de Q300 por contrato.</p>
+      <div class="comparison-container" role="region" aria-label="Comparación de planes" tabindex="0">
+        <table class="comparison-table">
+          <caption>Servicios incluidos y modalidad de pago por plan</caption>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Precio y pago</th><th scope="col">Dirección fiscal y comercial</th><th scope="col">Correspondencia</th><th scope="col">PBX (minutos salientes al mes)</th><th scope="col">Sala al mes</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Dirección Fiscal</th><td>Q1,800 por año, por adelantado</td><td>Incluidas</td><td>Incluida</td><td>—</td><td>—</td></tr>
+            <tr><th scope="row">Básico</th><td>Q375 al mes</td><td>Incluidas</td><td>Incluida</td><td>50 min</td><td>8 horas</td></tr>
+            <tr><th scope="row">EOffice</th><td>Q575 al mes</td><td>Incluidas</td><td>Incluida</td><td>150 min</td><td>25 horas</td></tr>
+            <tr><th scope="row">Premium</th><td>Q750 al mes</td><td>Incluidas</td><td>Incluida</td><td>250 min</td><td>40 horas</td></tr>
+            <tr><th scope="row">PBX Cloud</th><td>Q150 al mes</td><td>—</td><td>—</td><td>250 min</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
       <div class="grid-3">
         <div class="card">
           <h3>Plan Básico</h3>
@@ -210,8 +208,8 @@ import ContactForm from '../components/ContactForm.astro';
       <div class="grid-2-centered">
         <div class="card">
           <h3>Plan Dirección Fiscal</h3>
-          <div class="price">Q150<span>/mes</span></div>
-          <p class="plan-desc">Q150 al mes, con pago anual anticipado de Q1,800.</p>
+          <div class="price">Q1,800<span>/año</span></div>
+          <p class="plan-desc">Pago anual anticipado. Equivale a Q150 al mes.</p>
           <ul>
             <li>Dirección fiscal y comercial para SAT y Registro Mercantil.</li>
             <li>Recepción de correspondencia.</li>
@@ -237,11 +235,11 @@ import ContactForm from '../components/ContactForm.astro';
     <div class="benefits-column">
       <div class="benefits-info">
         <p>
-          Nuestros planes de <strong>oficinas virtuales</strong> que incluyen uso de <strong>salas de reuniones</strong> garantizan una experiencia de servicio al cliente de élite. Disfrute de servicios como <strong>Agua, Café, Internet de alta velocidad, Aire Acondicionado</strong> y una <strong>tarifa preferencial de parqueo</strong> en Zona Pradera. Además, como beneficio exclusivo, otorgamos <strong>1 hora gratis de parqueo a motoristas</strong>.
+          Las salas de reuniones en Zona Pradera cuentan con agua, café, internet y aire acondicionado. Estos planes incluyen tarifa preferencial de parqueo. Consulte la disponibilidad al programar su reunión.
         </p>
       </div>
       <div class="promo-box">
-        <p>¡Optimice su inversión! Pague su plan de forma <strong>semestral</strong> y obtenga el <strong>7mo mes totalmente GRATIS</strong>.</p>
+        <p>Consulte qué planes incluyen el séptimo mes sin costo al pagar seis meses por adelantado.</p>
       </div>
     </div>
     <div id="cotizar" class="form-column">
@@ -270,39 +268,6 @@ import ContactForm from '../components/ContactForm.astro';
     </div>
   </section>
 
-  <section class="comparison-section">
-    <div class="container">
-      <h2 class="text-center">Oficina Virtual vs. Oficina Convencional</h2>
-      <div class="comparison-container">
-        <table class="comparison-table">
-          <thead>
-            <tr>
-              <th>Característica</th>
-              <th>Oficina Convencional</th>
-              <th>Oficina Virtual (Todo es Digital)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Inversión Inicial</strong></td>
-              <td>Alta (Depósitos, mobiliario)</td>
-              <td>Suscripción mensual + Q300 contrato</td>
-            </tr>
-            <tr>
-              <td><strong>Costos Fijos</strong></td>
-              <td>Personal, renta, teléfono, luz, agua, internet</td>
-              <td><strong>Incluidos</strong> en su pago</td>
-            </tr>
-            <tr>
-              <td><strong>Ahorro Estimado</strong></td>
-              <td>0%</td>
-              <td><strong>Hasta un 90% mensual</strong></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
 
   <section class="faq-section-virtual">
     <div class="container">
@@ -314,15 +279,19 @@ import ContactForm from '../components/ContactForm.astro';
             </div>
             <div class="faq-card">
                 <h3>¿Cómo ayuda el domicilio fiscal a mi empresa?</h3>
-                <p>Le permite registrar su negocio ante la <strong><a href="/oficinas-virtuales-sat-guatemala">SAT</a> y el Registro Mercantil</strong> con una dirección de alto perfil en <strong><a href="https://www.zonapradera.com/" target="_blank" rel="nofollow">Zona Pradera</a></strong>, separando su dirección personal de la comercial y proyectando solidez ante sus aliados.</p>
+                <p>Es una dirección física en Zona Pradera donde se recibe correspondencia. Consulte la <a href="/oficinas-virtuales-sat-guatemala">guía de domicilio fiscal para SAT</a> y confirme los documentos que requiere su trámite.</p>
             </div>
             <div class="faq-card">
                 <h3>¿Qué pasa si recibo papelería legal o paquetes?</h3>
                 <p>Nuestro equipo de recepción en Torre 2 gestiona toda su correspondencia. Le notificamos de inmediato vía WhatsApp o correo electrónico para que pueda pasar a recogerla o solicitar un envío.</p>
             </div>
             <div class="faq-card">
-                <h3>¿El servicio de PBX Cloud tiene costo adicional?</h3>
-                <p>Nuestros planes ya incluyen tecnología <strong>PBX Cloud</strong>. Esto le da una central telefónica digital con menú (IVR) y la capacidad de atender a sus clientes como una gran corporación desde su celular.</p>
+                <h3>¿Qué planes incluyen PBX Cloud?</h3>
+                <p>Los planes Básico, EOffice y Premium incluyen PBX Cloud. También puede contratarlo por separado. El plan Dirección Fiscal incluye dirección y correspondencia.</p>
+            </div>
+            <div class="faq-card">
+                <h3>¿Cuántas horas de sala incluye cada plan?</h3>
+                <p>El plan Básico incluye 8 horas al mes, EOffice incluye 25 y Premium incluye 40.</p>
             </div>
         </div>
     </div>
@@ -330,13 +299,13 @@ import ContactForm from '../components/ContactForm.astro';
 
    <section class="gallery-section">
     <div class="container">
-      <h2 class="text-center">Nuestras Instalaciones: Prestigio y Comodidad</h2>
+      <h2 class="text-center">Recepción y salas de reuniones en Zona Pradera</h2>
       <div class="gallery-custom-grid">
-        <div class="gallery-item vertical"><img src="/salas-reuniones-renta-guatemala.webp" alt="Oficinas virtuales economicas Guatemala" loading="lazy" /></div>
+        <div class="gallery-item vertical"><img src="/salas-reuniones-renta-guatemala.webp" alt="Sala de reuniones de Todo es Digital" loading="lazy" /></div>
         <div class="gallery-item vertical"><img src="/oficina-virtual-guatemala.webp" alt="Oficina Virtual Guatemala" loading="lazy" /></div>
         
         <div class="gallery-item"><img src="/oficinas-virtuales-guatemala-2026.webp" alt="Oficinas virtuales Guatemala 2026" loading="lazy" /></div>
-        <div class="gallery-item"><img src="/recepcion-oficinas-virtuales-guatemala.webp" alt="Recepcion oficina virtual" loading="lazy" /></div>
+        <div class="gallery-item"><img src="/recepcion-oficinas-virtuales-guatemala.webp" alt="Recepción de Todo es Digital en Zona Pradera" loading="lazy" /></div>
         <div class="gallery-item"><img src="/salas-reuniones-oficina-virtual-guatemala.webp" alt="Sala de reuniones de oficina virtual en Guatemala" loading="lazy" /></div>
         <div class="gallery-item"><img src="/oficinas-virtuales-alquiler-guatemala.webp" alt="Oficina Virtual con sala de reuniones" loading="lazy" /></div>
         <div class="gallery-item"><img src="/oficinas-guatemala-domicilio-fiscal.webp" alt="Espacios de oficina virtual Guatemala" loading="lazy" /></div>
@@ -441,6 +410,8 @@ import ContactForm from '../components/ContactForm.astro';
 
   .comparison-container { overflow-x: auto; margin-top: 30px; }
   .comparison-table { width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; }
+  .comparison-table caption { text-align: left; font-weight: 700; padding: 0 0 0.5rem; }
+  .comparison-table { min-width: 42rem; margin-bottom: 1.5rem; }
   .comparison-table th, .comparison-table td { padding: 15px; border: 1px solid #eee; text-align: left; }
 
   .oficinas-split-section { padding: 60px 0; background-color: #fff; }
