@@ -5,8 +5,8 @@ import ContactForm from '../components/ContactForm.astro';
 ---
 
 <MainLayout 
-  title="Oficinas virtuales en Guatemala desde Q375 | Todo es Digital"
-  description="Oficinas virtuales en Guatemala desde Q375 al mes en Zona Pradera, zona 10. Incluye domicilio fiscal, recepción de correspondencia, PBX Cloud y salas."
+  title="Oficinas virtuales en Guatemala | Zona 10 desde Q375"
+  description="Oficina virtual en Zona Pradera desde Q375 al mes. Incluye dirección fiscal, correspondencia, PBX y 8 horas de sala de reuniones. Cotiza por WhatsApp."
   canonicalURL={currentCanonicalURL}
 >
 <script type="application/ld+json" is:inline>
@@ -75,8 +75,8 @@ import ContactForm from '../components/ContactForm.astro';
       "@type": "WebPage",
       "@id": "https://todoesdigital.com/oficinas-virtuales-guatemala/#webpage",
       "url": "https://todoesdigital.com/oficinas-virtuales-guatemala",
-      "name": "Oficinas virtuales en Guatemala desde Q375 | Todo es Digital",
-      "description": "Oficinas virtuales en Guatemala desde Q375 al mes en Zona Pradera, zona 10. Incluye domicilio fiscal, recepción de correspondencia, PBX Cloud y salas.",
+      "name": "Oficinas virtuales en Guatemala | Zona 10 desde Q375",
+      "description": "Oficina virtual en Zona Pradera desde Q375 al mes. Incluye dirección fiscal, correspondencia, PBX y 8 horas de sala de reuniones. Cotiza por WhatsApp.",
       "publisher": {
         "@type": "Organization",
         "name": "Todo es Digital",
@@ -463,3 +463,11 @@ import ContactForm from '../components/ContactForm.astro';
     .faq-grid-virtual { grid-template-columns: 1fr; }
   }
 </style>
+
+<script is:inline>
+  document.addEventListener("click", (event) => {
+    const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+    if (!(link instanceof HTMLAnchorElement) || new URL(link.href).hostname !== "wa.me") return;
+    (window.dataLayer ||= []).push({ event: "contact_whatsapp" });
+  });
+</script>
