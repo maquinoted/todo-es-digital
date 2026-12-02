@@ -137,6 +137,9 @@ const isEventService = normalizedService.includes("sala") || normalizedService.i
           headers: { 'Accept': 'application/json' }
         });
         if (response.ok) {
+          if (window.location.pathname.replace(//$/, '') === '/oficinas-virtuales-guatemala') {
+            (window.dataLayer ||= []).push({ event: 'contact_form_success' });
+          }
           window.location.href = "/gracias"; 
         } else {
           const errorData = await response.json();
