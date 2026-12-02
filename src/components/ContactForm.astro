@@ -138,7 +138,14 @@ const isEventService = normalizedService.includes("sala") || normalizedService.i
         });
         if (response.ok) {
           if (window.location.pathname.replace(//$/, '') === '/oficinas-virtuales-guatemala') {
-            (window.dataLayer ||= []).push({ event: 'contact_form_success' });
+            const redirect = () => { window.location.href = '/gracias'; };
+            const timeout = window.setTimeout(redirect, 900);
+            (window.dataLayer ||= []).push({
+              event: 'contact_form_success',
+              eventCallback: () => { window.clearTimeout(timeout); redirect(); },
+              eventTimeout: 800
+            });
+            return;
           }
           window.location.href = "/gracias"; 
         } else {
