@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://todoesdigital.com/</loc>
-    <lastmod>2026-02-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://todoesdigital.com/alquiler-salas-reuniones-guatemala</loc>
-    <lastmod>2026-02-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://todoesdigital.com/oficinas-virtuales-guatemala</loc>
-    <lastmod>2026-02-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -39,5 +39,8 @@
     <loc>https://todoesdigital.com/requisitos-creacion-empresa-guatemala</loc>
     <lastmod>2026-02-27</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://todoesdigital.com/cambio-domicilio-rtu-sat</loc>
   </url>
 </urlset>

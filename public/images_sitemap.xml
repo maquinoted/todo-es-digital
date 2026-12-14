@@ -2,9 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://todoesdigital.com/</loc>
-    <lastmod>2026-02-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
       <image:image>
         <image:loc>https://todoesdigital.com/recepcionista-oficina-virtual-guatemala.webp</image:loc>
       </image:image>
@@ -19,19 +16,13 @@
       </image:image>
   </url>
   <url>
-    <loc>https://todoesdigital.com/espacios-cowork-guatemala</loc>
-    <lastmod>2026-02-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
+    <loc>https://todoesdigital.com/coworking-guatemala</loc>
       <image:image>
         <image:loc>https://todoesdigital.com/cowork-guatemala-zona10.webp</image:loc>
       </image:image>
   </url>
   <url>
     <loc>https://todoesdigital.com/alquiler-salas-reuniones-guatemala</loc>
-    <lastmod>2026-02-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
       <image:image>
         <image:loc>https://todoesdigital.com/salas-reuniones-renta-guatemala.webp</image:loc>
       </image:image>
@@ -56,9 +47,6 @@
   </url>
   <url>
     <loc>https://todoesdigital.com/oficinas-virtuales-guatemala</loc>
-    <lastmod>2026-02-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
       <image:image>
         <image:loc>https://todoesdigital.com/salas-reuniones-renta-guatemala.webp</image:loc>
       </image:image>
